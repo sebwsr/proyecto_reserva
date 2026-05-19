@@ -20,8 +20,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         $error = 'El nombre y los apellidos deben ser solo texto y no contener números.';
     }elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
         $error = 'El correo electrónico no es válido.';
-    }elseif ($productos < 1 || $productos >=3) {
-        $error = 'El número de productos debe ser entre 1 y 5.';
+    }elseif ($productos < 1 || $productos >3) {
+        $error = 'El número de productos debe ser entre 1 y 3.';
     }else{
         $checkEmail = $conn->prepare("SELECT COUNT(*) FROM reservas WHERE correo = :correo");
         $checkEmail->bindParam(":correo", $email);
