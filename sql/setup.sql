@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS reselva;
+USE reselva;
+
+CREATE TABLE IF NOT EXISTS reservas (
+    nombre VARCHAR(100) NOT NULL,
+    apellidos VARCHAR(100) NOT NULL,
+    correo VARCHAR(255) PRIMARY KEY UNIQUE NOT NULL,
+    numero_productos_reservados INT UNIQUE NOT NULL DEFAULT 1
+);

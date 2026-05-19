@@ -1,0 +1,16 @@
+{
+    "[php]": {
+        "editor.tabSize": 2
+    },
+    "[html]": {
+        "editor.tabSize": 2
+    },
+    "[javascript]": {
+        "editor.tabSize": 2
+    },
+    "files.insertFinalNewline": true,
+    "editor.fontSize": 14,
+    "editor.lineHeight": 18,
+    "terminal.integrated.fontSize": 14,
+    "window.zoomLevel": 0.75
+}
